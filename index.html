@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Donna">
+<meta name="theme-color" content="#111111">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<title>Donna</title>
+<style>
+:root{--bg:#111;--surface:#191919;--s2:#202020;--border:#2c2c2c;--text:#f2f2f2;--text2:#a1a1aa;--text3:#71717a;--amber:#f5b95b;--red:#f87171;--mono:ui-monospace,"SF Mono",Menlo,monospace}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--text);font:16px/1.4 -apple-system,system-ui,sans-serif}
+body{padding:env(safe-area-inset-top) 0 calc(64px + env(safe-area-inset-bottom))}
+header{position:sticky;top:0;z-index:5;background:rgba(17,17,17,.92);backdrop-filter:blur(12px);padding:12px 16px 8px;border-bottom:1px solid var(--border);display:flex;align-items:baseline;gap:10px}
+header h1{font-size:20px;margin:0;font-weight:650}
+header .st{margin-left:auto;font:12px var(--mono);color:var(--text3);text-align:right}
+main{padding:10px 12px}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:rgba(17,17,17,.95);backdrop-filter:blur(12px);border-top:1px solid var(--border);padding-bottom:env(safe-area-inset-bottom)}
+nav button{flex:1;background:none;border:0;color:var(--text3);font-size:12px;padding:10px 0 8px}
+nav button.on{color:var(--text)}
+nav b{display:block;font-size:18px;font-weight:500;margin-bottom:1px}
+textarea,input,select{width:100%;background:var(--surface);border:1px solid var(--border);border-radius:10px;color:var(--text);font:inherit;padding:12px;outline:none}
+textarea{min-height:140px;resize:none}
+.btn{background:var(--text);color:#111;border:0;border-radius:10px;font-weight:600;padding:12px 16px;font-size:16px}
+.btn.sec{background:var(--s2);color:var(--text);font-weight:500;border:1px solid var(--border)}
+.row{display:flex;gap:8px;margin-top:8px;align-items:center}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:12px;overflow:hidden;margin-bottom:12px}
+.h{font:12px var(--mono);color:var(--text3);text-transform:uppercase;letter-spacing:.06em;padding:14px 4px 6px;display:flex;justify-content:space-between}
+.t{display:flex;align-items:center;gap:12px;padding:12px 14px;border-top:1px solid #232323}
+.t:first-child{border-top:0}
+.t .chk{width:22px;height:22px;border:2px solid #555;border-radius:6px;flex:none}
+.t.done .chk{background:#444;border-color:#444}
+.t.done .ti{color:var(--text3);text-decoration:line-through}
+.t .ti{flex:1;min-width:0}
+.t .sub{font-size:13px;color:var(--text2);margin-top:1px}
+.due{font:13px var(--mono);color:var(--text2);white-space:nowrap}
+.due.hot{color:var(--amber)}.due.over{color:var(--red)}
+.pending{font:11px var(--mono);color:var(--amber)}
+.note{padding:12px 14px;border-top:1px solid #232323;font-size:15px;white-space:pre-wrap}
+.note:first-child{border-top:0}
+.note small{display:block;color:var(--text3);font:12px var(--mono);margin-top:4px}
+.hint{color:var(--text3);font-size:13px;margin:8px 2px}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--s2);border:1px solid var(--border);padding:10px 16px;border-radius:12px;font-size:14px;z-index:9}
+.seg{display:flex;gap:6px;margin:4px 0 6px;overflow-x:auto}
+.seg button{background:var(--surface);border:1px solid var(--border);color:var(--text2);border-radius:16px;padding:6px 12px;font-size:13px;white-space:nowrap}
+.seg button.on{color:var(--text);border-color:#555}
+code{font:12px var(--mono);background:#222;padding:2px 5px;border-radius:4px;word-break:break-all}
+ol{padding-left:20px;color:var(--text2);font-size:14px}ol li{margin:6px 0}
+</style>
+</head>
+<body>
+<header><h1 id="title">Donna</h1><div class="st" id="st"></div></header>
+<main id="m"></main>
+<nav id="nav"></nav>
+<script src="app.js"></script>
+</body>
+</html>
