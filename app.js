@@ -75,7 +75,7 @@ const tm = (d) => new Date(d).toLocaleTimeString('en-GB', { hour: '2-digit', min
 
 function taskRow(t) {
   return `<div class="t ${t.status === 'done' ? 'done' : ''}" data-id="${esc(t.id)}"><span class="chk" data-toggle="${esc(t.id)}"></span>
-    <div class="ti">${esc(t.title)}<div class="sub">${esc(t.courseName || t.project || '')}${t.pending ? ' <span class="pending">pending sync</span>' : ''}</div></div>
+    <div class="ti">${esc(t.title)}${t.provisional ? ' <span class="pending">provisional</span>' : ''}<div class="sub">${esc(t.courseName || t.project || '')}${t.pending ? ' <span class="pending">pending sync</span>' : ''}</div></div>
     ${t.due ? `<span class="due ${dcls(t.due)}">${until(t.due)}</span>` : ''}</div>`;
 }
 
